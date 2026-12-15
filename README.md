@@ -4,7 +4,7 @@
 
 Consumer Behaviour Analysis course project (UEH). Estimates a household electricity demand system with a Quadratic Almost Ideal Demand System (QAIDS) extended with time-of-use tariff variables, using VHLSS 2022. Contents: Stata do-files and logs, LaTeX source (`02. code latex`), figures (`04. picture`), draft and submitted versions (English and Vietnamese).
 
-**Author:** Truong Nhat Duy (Truong Nhat Duy), University of Economics Ho Chi Minh City (UEH).
+**Author:** Trương Nhật Duy (Truong Nhat Duy), University of Economics Ho Chi Minh City (UEH).
 
 **Period:** Oct 2025 - Dec 2025 (Consumer Behaviour Analysis course, UEH). Dates are taken from file timestamps.
 
